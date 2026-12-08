@@ -48,8 +48,3 @@
 - Automação de processos
 - Consultas SQL
 
-### Contato
-
-- LinkedIn: SEU_LINKEDIN
-- GitHub: https://github.com/SEU_USUARIO
-- E-mail: SEU_EMAIL

@@ -17,7 +17,7 @@ I'm a Software Engineering student, music enthusiast, and tech lover.
 <br>
 really into data engineering and backend dev, always down to learn new stuff and take on random challenges.
 <br>
-outside of code, hooked on grimkeep right now and a huge fan of alice madness returns and minecraft, hoodwinked enthusiast, nb | autistic | guitar player, always chasing the next cool thing to build or play.
+outside of code, hooked on grimkeep and a huge fan of alice madness returns and minecraft, hoodwinked enthusiast, nb | autistic | guitar player, always chasing the next cool thing to build or play.
 </p>
 
 <br clear="left">

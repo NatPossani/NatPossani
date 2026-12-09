@@ -1,17 +1,26 @@
-<h1 align="center">Natália Possani de Lima</h1>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="assets/header-dark.svg">
+  <img
+    alt="Natália Possani - Software Engineering | Data & Backend"
+    src="assets/header-light.svg"
+    width="100%">
+</picture>
 
 <h3 align="center">Software Engineering Student | Data & Backend</h3>
 
 <p>
   
 <h3>about me</h3>
-  Hi! I'm Nat :)
 
   I'm a Software Engineering student, music enthusiast, and tech lover. I'm particularly interested in Data Engineering and Backend Development, always looking for opportunities to learn, grow, and take on new challenges.
   
 </p>
 
 ---
+
+<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="400" align="right">
 
 ### Languages:
 ![Python](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=0D1117)

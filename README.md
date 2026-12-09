@@ -13,11 +13,11 @@
 <p align="center">
 <b><i>Hi! I'm Nat :)</i></b>
 <br><br>
-I'm a <b>Software Engineering</b> student, <b>music enthusiast</b>, and <b>tech lover</b>.
+I'm a Software Engineering student, music enthusiast, and tech lover.
 <br>
-I'm particularly interested in <b>Data Engineering</b> and <b>Backend Development</b>,
+really into data engineering and backend dev, always down to learn new stuff and take on random challenges.
 <br>
-always looking for opportunities to learn, grow, and take on new challenges.
+outside of code, hooked on grimkeep right now and a huge fan of alice madness returns and minecraft, hoodwinked enthusiast, nb | autistic | guitar player, always chasing the next cool thing to build or play.
 </p>
 
 <br clear="left">

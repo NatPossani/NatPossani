@@ -1,94 +1,111 @@
+<!-- HEADER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0003,50:2b0711,100:521020&height=190&section=header&font=Cinzel+Decorative&text=software%20engineering%20%7C%20data%20%7C%20backend%20%7C%20music&fontColor=C41E3A&fontSize=30&fontAlign=50&fontAlignY=45" width="100%" alt="software engineering | data | backend | music" />
 
 <!-- ABOUT ME -->
 
-<div align="left">
+<img src="assets/dark-cat.png" alt="Black cat" width="240" align="left">
 
-  <h3>About Me</h3>
-
-  <img src="assets/red-cat.png" alt="Red cat" width="130" align="right">
-
-  <p>
-    Hi! I'm Nat :)
-    <br><br>
-    I'm a Software Engineering student, music enthusiast, and tech lover.
-    I'm particularly interested in Data Engineering and Backend Development,
-    always looking for opportunities to learn, grow, and take on new challenges.
-  </p>
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&weight=700&size=44&duration=3500&pause=1200&color=C41E3A&center=true&vCenter=true&width=480&height=70&lines=About+Me;%E2%98%A0%EF%B8%8E+Hi%2C+I'm+Nat+%E2%98%A0%EF%B8%8E" alt="About Me" />
 </div>
+
+<p align="center">
+<b><i>Hi! I'm Nat :)</i></b>
+<br><br>
+I'm a <b>Software Engineering</b> student, <b>music enthusiast</b>, and <b>tech lover</b>.
+<br>
+I'm particularly interested in <b>Data Engineering</b> and <b>Backend Development</b>,
+<br>
+always looking for opportunities to learn, grow, and take on new challenges.
+</p>
+
+<br clear="left">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0004,50:5B101C,100:0d0004&height=3&section=header" width="100%" alt="divider" />
+
+<!-- TECH STACK -->
+
+<h3>𝕷𝖆𝖓𝖌𝖚𝖆𝖌𝖊𝖘</h3>
+
+![Python](https://img.shields.io/badge/-Python-5B101C?style=for-the-badge&logo=python&logoColor=E8B4BC)
+![Java](https://img.shields.io/badge/-Java-5B101C?style=for-the-badge&logo=openjdk&logoColor=E8B4BC)
+![C](https://img.shields.io/badge/-C-5B101C?style=for-the-badge&logo=c&logoColor=E8B4BC)
+![JavaScript](https://img.shields.io/badge/-JavaScript-5B101C?style=for-the-badge&logo=javascript&logoColor=E8B4BC)
+![TypeScript](https://img.shields.io/badge/-TypeScript-5B101C?style=for-the-badge&logo=typescript&logoColor=E8B4BC)
+
+<img src="assets/red-bats.png" alt="Red bats" width="260" align="right">
+
+<h3>𝕯𝖆𝖙𝖆 & 𝕯𝖆𝖙𝖆𝖇𝖆𝖘𝖊𝖘</h3>
+
+![SQL](https://img.shields.io/badge/-SQL-751C2B?style=for-the-badge&logoColor=E8B4BC)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-751C2B?style=for-the-badge&logo=postgresql&logoColor=E8B4BC)
+![MySQL](https://img.shields.io/badge/-MySQL-751C2B?style=for-the-badge&logo=mysql&logoColor=E8B4BC)
+![Supabase](https://img.shields.io/badge/-Supabase-751C2B?style=for-the-badge&logo=supabase&logoColor=E8B4BC)
+
+<h3>𝕭𝖆𝖈𝖐𝖊𝖓𝖉 & 𝕬𝖚𝖙𝖔𝖒𝖆𝖙𝖎𝖔𝖓</h3>
+
+![REST API](https://img.shields.io/badge/-REST_API-8B2638?style=for-the-badge&logo=swagger&logoColor=E8B4BC)
+![JSON](https://img.shields.io/badge/-JSON-8B2638?style=for-the-badge&logo=json&logoColor=E8B4BC)
+![n8n](https://img.shields.io/badge/-n8n-8B2638?style=for-the-badge&logo=n8n&logoColor=E8B4BC)
+
+<h3>𝕿𝖔𝖔𝖑𝖘</h3>
+
+![Git](https://img.shields.io/badge/-Git-5B101C?style=for-the-badge&logo=git&logoColor=E8B4BC)
+![GitHub](https://img.shields.io/badge/-GitHub-5B101C?style=for-the-badge&logo=github&logoColor=E8B4BC)
+![VS Code](https://img.shields.io/badge/-VS_Code-5B101C?style=for-the-badge&logo=visualstudiocode&logoColor=E8B4BC)
+![Postman](https://img.shields.io/badge/-Postman-5B101C?style=for-the-badge&logo=postman&logoColor=E8B4BC)
+![Docker](https://img.shields.io/badge/-Docker-5B101C?style=for-the-badge&logo=docker&logoColor=E8B4BC)
+![Jira](https://img.shields.io/badge/-Jira-5B101C?style=for-the-badge&logo=jira&logoColor=E8B4BC)
 
 <br clear="right">
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0004,50:5B101C,100:0d0004&height=3&section=header" width="100%" alt="divider" />
 
-<!-- DECORATIVE IMAGE -->
+<!-- SPOTIFY -->
 
-<img src="assets/red-bats.png" alt="Red bats" width="180" align="right">
+<img src="assets/red-mouth.png" alt="Red vampire mouth" width="200" align="left">
 
-<!-- LANGUAGES -->
-
-### Languages:
-
-![Python](https://img.shields.io/badge/-Python-5B101C?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=5B101C)
-![Java](https://img.shields.io/badge/-Java-5B101C?style=for-the-badge&logo=openjdk&logoColor=ED8B00&labelColor=5B101C)
-![C](https://img.shields.io/badge/-C-5B101C?style=for-the-badge&logo=c&logoColor=A8B9CC&labelColor=5B101C)
-![JavaScript](https://img.shields.io/badge/-JavaScript-5B101C?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=5B101C)
-![TypeScript](https://img.shields.io/badge/-TypeScript-5B101C?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=5B101C)
-
-<!-- DATA & DATABASES -->
-
-### Data & Databases:
-
-![SQL](https://img.shields.io/badge/-SQL-751C2B?style=for-the-badge&logo=mysql&logoColor=4479A1&labelColor=751C2B)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-751C2B?style=for-the-badge&logo=postgresql&logoColor=316192&labelColor=751C2B)
-![MySQL](https://img.shields.io/badge/-MySQL-751C2B?style=for-the-badge&logo=mysql&logoColor=4479A1&labelColor=751C2B)
-![Supabase](https://img.shields.io/badge/-Supabase-751C2B?style=for-the-badge&logo=supabase&logoColor=3ECF8E&labelColor=751C2B)
-
-<!-- BACKEND & AUTOMATION -->
-
-### Backend & Automation:
-
-![REST API](https://img.shields.io/badge/-REST_API-8B2638?style=for-the-badge&logo=fastapi&logoColor=009688&labelColor=8B2638)
-![JSON](https://img.shields.io/badge/-JSON-8B2638?style=for-the-badge&logo=json&logoColor=FFFFFF&labelColor=8B2638)
-![n8n](https://img.shields.io/badge/-n8n-8B2638?style=for-the-badge&logo=n8n&logoColor=EA4B71&labelColor=8B2638)
-
-<!-- TOOLS -->
-
-### Tools:
-
-![Git](https://img.shields.io/badge/-Git-5B101C?style=for-the-badge&logo=git&logoColor=F05032&labelColor=5B101C)
-![GitHub](https://img.shields.io/badge/-GitHub-5B101C?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=5B101C)
-![VS Code](https://img.shields.io/badge/-VS_Code-5B101C?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=5B101C)
-![Postman](https://img.shields.io/badge/-Postman-5B101C?style=for-the-badge&logo=postman&logoColor=FF6C37&labelColor=5B101C)
-![Docker](https://img.shields.io/badge/-Docker-5B101C?style=for-the-badge&logo=docker&logoColor=2496ED&labelColor=5B101C)
-![Jira](https://img.shields.io/badge/-Jira-5B101C?style=for-the-badge&logo=jira&logoColor=0052CC&labelColor=5B101C)
-
-<br clear="right">
-
-<div align="right">
-  <img src="assets/dark-cat.png" alt="Black cat" width="115">
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=40&duration=3000&pause=1000&color=C41E3A&center=true&vCenter=true&width=480&height=60&lines=%E2%98%A0%EF%B8%8E+On+Repeat+%E2%98%A0%EF%B8%8E;What+I'm+Listening+To" alt="On Repeat" />
 </div>
 
----
+<p align="center"><i>music is half of my personality, the other half is code</i></p>
 
-<!-- CONNECT WITH ME -->
-
-### Connect with me:
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/natalia-possani-de-lima/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-5B101C?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-  </a>
-
-  <a href="https://github.com/NatPossani" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-5B101C?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-  </a>
-
-  <a href="mailto:natplfaculdade@gmail.com">
-    <img src="https://img.shields.io/badge/Email-5B101C?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+<p align="center">
+  <a href="https://open.spotify.com/user/SEU_USER_ID_SPOTIFY" target="_blank">
+    <img src="https://spotify-github-profile.kittinan.vercel.app/api/view?uid=SEU_USER_ID_SPOTIFY&cover_image=true&theme=novatorem&show_offline=true&background_theme=blur&bar_color=C41E3A&bar_color_cover=false" alt="Spotify" width="460" />
   </a>
 </p>
 
-<div align="right">
-  <img src="assets/red-mouth.png" alt="Red vampire mouth" width="100">
+<br clear="left">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0004,50:5B101C,100:0d0004&height=3&section=header" width="100%" alt="divider" />
+
+<!-- CONNECT WITH ME -->
+
+<img src="assets/red-cat.png" alt="Red cat" width="230" align="right">
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&weight=700&size=44&duration=3500&pause=1200&color=C41E3A&center=true&vCenter=true&width=520&height=70&lines=Connect+With+Me;%E2%98%A0%EF%B8%8E+Let's+talk+%E2%98%A0%EF%B8%8E" alt="Connect With Me" />
 </div>
+
+<p align="center">
+<i>find me in the dark, I reply fast</i>
+<br><br>
+<a href="https://www.linkedin.com/in/natalia-possani-de-lima/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-5B101C?style=for-the-badge&logo=linkedin&logoColor=E8B4BC" alt="LinkedIn" height="42" />
+</a>
+<a href="https://github.com/NatPossani" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-5B101C?style=for-the-badge&logo=github&logoColor=E8B4BC" alt="GitHub" height="42" />
+</a>
+<a href="mailto:natplfaculdade@gmail.com">
+  <img src="https://img.shields.io/badge/Email-5B101C?style=for-the-badge&logo=gmail&logoColor=E8B4BC" alt="Email" height="42" />
+</a>
+</p>
+
+<br clear="right">
+
+<!-- FOOTER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0003,50:2b0711,100:521020&height=100&section=footer" width="100%" alt="footer" />

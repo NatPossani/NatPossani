@@ -4,7 +4,7 @@
 
 <!-- ABOUT ME -->
 
-<img src="assets/dark-cat.png" alt="Black cat" width="240" align="left">
+<img src="assets/dark-cat.png" alt="Black cat" width="240" align="right">
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&weight=700&size=44&duration=3500&pause=1200&color=C41E3A&center=true&vCenter=true&width=480&height=70&lines=About+Me;%E2%98%A0%EF%B8%8E+Hi%2C+I'm+Nat+%E2%98%A0%EF%B8%8E" alt="About Me" />
@@ -18,6 +18,26 @@ I'm a <b>Software Engineering</b> student, <b>music enthusiast</b>, and <b>tech 
 I'm particularly interested in <b>Data Engineering</b> and <b>Backend Development</b>,
 <br>
 always looking for opportunities to learn, grow, and take on new challenges.
+</p>
+
+<br clear="left">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0004,50:5B101C,100:0d0004&height=3&section=header" width="100%" alt="divider" />
+
+<!-- SPOTIFY -->
+
+<img src="assets/red-mouth.png" alt="Red vampire mouth" width="200" align="left">
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=40&duration=3000&pause=1000&color=C41E3A&center=true&vCenter=true&width=480&height=60&lines=%E2%98%A0%EF%B8%8E+On+Repeat+%E2%98%A0%EF%B8%8E;What+I'm+Listening+To" alt="On Repeat" />
+</div>
+
+<p align="center"><i>music is half of my personality, the other half is code</i></p>
+
+<p align="center">
+  <a href="https://open.spotify.com/user/48xwszlx07c4iumfp0rw93irn" target="_blank">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=48xwszlx07c4iumfp0rw93irn&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=c10000&bar_color_cover=false" alt="Spotify" />
+  </a>
 </p>
 
 <br clear="left">
@@ -62,29 +82,9 @@ always looking for opportunities to learn, grow, and take on new challenges.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0004,50:5B101C,100:0d0004&height=3&section=header" width="100%" alt="divider" />
 
-<!-- SPOTIFY -->
-
-<img src="assets/red-mouth.png" alt="Red vampire mouth" width="200" align="left">
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pirata+One&size=40&duration=3000&pause=1000&color=C41E3A&center=true&vCenter=true&width=480&height=60&lines=%E2%98%A0%EF%B8%8E+On+Repeat+%E2%98%A0%EF%B8%8E;What+I'm+Listening+To" alt="On Repeat" />
-</div>
-
-<p align="center"><i>music is half of my personality, the other half is code</i></p>
-
-<p align="center">
-  <a href="https://open.spotify.com/user/48xwszlx07c4iumfp0rw93irn" target="_blank">
-    <img src="https://spotify-github-profile.kittinan.vercel.app/api/view?uid=48xwszlx07c4iumfp0rw93irn&cover_image=true&theme=novatorem&show_offline=true&background_theme=blur&bar_color=C41E3A&bar_color_cover=false" alt="Spotify" width="460" />
-  </a>
-</p>
-
-<br clear="left">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0004,50:5B101C,100:0d0004&height=3&section=header" width="100%" alt="divider" />
-
 <!-- CONNECT WITH ME -->
 
-<img src="assets/red-cat.png" alt="Red cat" width="230" align="right">
+<img src="assets/red-cat.png" alt="Red cat" width="230" align="left">
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=UnifrakturCook&weight=700&size=44&duration=3500&pause=1200&color=C41E3A&center=true&vCenter=true&width=520&height=70&lines=Connect+With+Me;%E2%98%A0%EF%B8%8E+Let's+talk+%E2%98%A0%EF%B8%8E" alt="Connect With Me" />

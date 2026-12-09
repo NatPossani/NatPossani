@@ -8,14 +8,9 @@
     width="100%">
 </picture>
 
-<h3 align="center">Software Engineering Student | Data & Backend</h3>
-
-<p>
-  
+<p>  
 <h3>about me</h3>
-
   I'm a Software Engineering student, music enthusiast, and tech lover. I'm particularly interested in Data Engineering and Backend Development, always looking for opportunities to learn, grow, and take on new challenges.
-  
 </p>
 
 ---

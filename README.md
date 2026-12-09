@@ -73,8 +73,8 @@ always looking for opportunities to learn, grow, and take on new challenges.
 <p align="center"><i>music is half of my personality, the other half is code</i></p>
 
 <p align="center">
-  <a href="https://open.spotify.com/user/SEU_USER_ID_SPOTIFY" target="_blank">
-    <img src="https://spotify-github-profile.kittinan.vercel.app/api/view?uid=SEU_USER_ID_SPOTIFY&cover_image=true&theme=novatorem&show_offline=true&background_theme=blur&bar_color=C41E3A&bar_color_cover=false" alt="Spotify" width="460" />
+  <a href="https://open.spotify.com/user/48xwszlx07c4iumfp0rw93irn" target="_blank">
+    <img src="https://spotify-github-profile.kittinan.vercel.app/api/view?uid=48xwszlx07c4iumfp0rw93irn&cover_image=true&theme=novatorem&show_offline=true&background_theme=blur&bar_color=C41E3A&bar_color_cover=false" alt="Spotify" width="460" />
   </a>
 </p>
 
